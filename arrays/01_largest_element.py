@@ -22,21 +22,9 @@ Constraints:
 from collections.abc import Sequence
 
 
+# Optimal Approach
 def largest_element(nums: Sequence[int]) -> int:
-    """Return the maximum integer in a non-empty sequence.
-
-    Approach (Linear Scan):
-        Initialize `largest` with the first element, then scan the remaining
-        elements and update `largest` whenever a strictly greater value is seen.
-        Initializing with `nums[0]` (instead of `0`) ensures arrays containing
-        only negative numbers are handled correctly.
-
-    Time Complexity:
-        O(n) — single pass through all `n` elements.
-
-    Space Complexity:
-        O(1) — constant extra space.
-    """
+    """Return the largest element in the array."""
     if not nums:
         raise ValueError("Input sequence must contain at least one element.")
 
