@@ -1,0 +1,37 @@
+# DSA in Python
+
+A personal repository created to push one Data Structures and Algorithms (DSA) question per day in Python and keep track of my daily problem-solving progress.
+
+## About This Repository
+
+- **Daily Consistency:** One solved DSA question is converted into Python and pushed to GitHub each day.
+- **Progress Tracking:** Every solved problem is saved as a standalone, numbered file grouped by topic so progress is easy to follow and review over time.
+- **Code Style:**
+  - Written in modern Python (`3.11+` type hints) using LeetCode-style `class Solution`.
+  - Each file includes the problem statement and examples at the top.
+  - When multiple approaches exist (Brute Force, Better, Optimal), all are included in the same file with the alternative approaches commented out and the optimal solution uncommented.
+
+## Repository Structure
+
+```text
+DSA_IN_PYTHON/
+├── arrays/
+│   ├── 01_largest_element.py
+│   ├── 02_second_largest_element.py
+│   ├── 03_check_if_array_is_sorted.py
+│   ├── 04_check_if_array_is_sorted_and_rotated.py
+│   └── 05_remove_duplicates_from_sorted_array.py
+└── README.md
+```
+
+## Progress Tracker
+
+### Arrays (`5` Completed)
+
+| # | Problem | Solution |
+| --- | --- | --- |
+| 01 | Largest Element in an Array | [01_largest_element.py](arrays/01_largest_element.py) |
+| 02 | Second Largest Element in an Array | [02_second_largest_element.py](arrays/02_second_largest_element.py) |
+| 03 | Check if Array is Sorted | [03_check_if_array_is_sorted.py](arrays/03_check_if_array_is_sorted.py) |
+| 04 | Check if Array Is Sorted and Rotated | [04_check_if_array_is_sorted_and_rotated.py](arrays/04_check_if_array_is_sorted_and_rotated.py) |
+| 05 | Remove Duplicates from Sorted Array | [05_remove_duplicates_from_sorted_array.py](arrays/05_remove_duplicates_from_sorted_array.py) |
