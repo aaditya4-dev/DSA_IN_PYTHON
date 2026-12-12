@@ -21,13 +21,14 @@ DSA_IN_PYTHON/
 │   ├── 03_check_if_array_is_sorted.py
 │   ├── 04_check_if_array_is_sorted_and_rotated.py
 │   ├── 05_remove_duplicates_from_sorted_array.py
-│   └── 06_left_rotate_by_one.py
+│   ├── 06_left_rotate_by_one.py
+│   └── 07_left_rotate_by_k_places.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`6` Completed)
+### Arrays (`7` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -37,3 +38,4 @@ DSA_IN_PYTHON/
 | 04 | Check if Array Is Sorted and Rotated | [04_check_if_array_is_sorted_and_rotated.py](arrays/04_check_if_array_is_sorted_and_rotated.py) |
 | 05 | Remove Duplicates from Sorted Array | [05_remove_duplicates_from_sorted_array.py](arrays/05_remove_duplicates_from_sorted_array.py) |
 | 06 | Left Rotate the Array by One Place | [06_left_rotate_by_one.py](arrays/06_left_rotate_by_one.py) |
+| 07 | Left Rotate the Array by K Places | [07_left_rotate_by_k_places.py](arrays/07_left_rotate_by_k_places.py) |
