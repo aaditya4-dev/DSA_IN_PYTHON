@@ -23,13 +23,14 @@ DSA_IN_PYTHON/
 │   ├── 05_remove_duplicates_from_sorted_array.py
 │   ├── 06_left_rotate_by_one.py
 │   ├── 07_left_rotate_by_k_places.py
-│   └── 08_move_zeroes.py
+│   ├── 08_move_zeroes.py
+│   └── 09_linear_search.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`8` Completed)
+### Arrays (`9` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -41,3 +42,4 @@ DSA_IN_PYTHON/
 | 06 | Left Rotate the Array by One Place | [06_left_rotate_by_one.py](arrays/06_left_rotate_by_one.py) |
 | 07 | Left Rotate the Array by K Places | [07_left_rotate_by_k_places.py](arrays/07_left_rotate_by_k_places.py) |
 | 08 | Move Zeroes | [08_move_zeroes.py](arrays/08_move_zeroes.py) |
+| 09 | Linear Search | [09_linear_search.py](arrays/09_linear_search.py) |
