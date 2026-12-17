@@ -25,13 +25,14 @@ DSA_IN_PYTHON/
 │   ├── 07_left_rotate_by_k_places.py
 │   ├── 08_move_zeroes.py
 │   ├── 09_linear_search.py
-│   └── 10_union_of_two_sorted_arrays.py
+│   ├── 10_union_of_two_sorted_arrays.py
+│   └── 11_intersection_of_two_sorted_arrays.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`10` Completed)
+### Arrays (`11` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -45,3 +46,4 @@ DSA_IN_PYTHON/
 | 08 | Move Zeroes | [08_move_zeroes.py](arrays/08_move_zeroes.py) |
 | 09 | Linear Search | [09_linear_search.py](arrays/09_linear_search.py) |
 | 10 | Union of Two Sorted Arrays | [10_union_of_two_sorted_arrays.py](arrays/10_union_of_two_sorted_arrays.py) |
+| 11 | Intersection of Two Sorted Arrays | [11_intersection_of_two_sorted_arrays.py](arrays/11_intersection_of_two_sorted_arrays.py) |
