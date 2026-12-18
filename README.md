@@ -26,13 +26,14 @@ DSA_IN_PYTHON/
 │   ├── 08_move_zeroes.py
 │   ├── 09_linear_search.py
 │   ├── 10_union_of_two_sorted_arrays.py
-│   └── 11_intersection_of_two_sorted_arrays.py
+│   ├── 11_intersection_of_two_sorted_arrays.py
+│   └── 12_missing_number.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`11` Completed)
+### Arrays (`12` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -47,3 +48,4 @@ DSA_IN_PYTHON/
 | 09 | Linear Search | [09_linear_search.py](arrays/09_linear_search.py) |
 | 10 | Union of Two Sorted Arrays | [10_union_of_two_sorted_arrays.py](arrays/10_union_of_two_sorted_arrays.py) |
 | 11 | Intersection of Two Sorted Arrays | [11_intersection_of_two_sorted_arrays.py](arrays/11_intersection_of_two_sorted_arrays.py) |
+| 12 | Missing Number | [12_missing_number.py](arrays/12_missing_number.py) |
