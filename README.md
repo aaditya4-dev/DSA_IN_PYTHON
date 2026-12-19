@@ -27,13 +27,14 @@ DSA_IN_PYTHON/
 │   ├── 09_linear_search.py
 │   ├── 10_union_of_two_sorted_arrays.py
 │   ├── 11_intersection_of_two_sorted_arrays.py
-│   └── 12_missing_number.py
+│   ├── 12_missing_number.py
+│   └── 13_max_consecutive_ones.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`12` Completed)
+### Arrays (`13` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -49,3 +50,4 @@ DSA_IN_PYTHON/
 | 10 | Union of Two Sorted Arrays | [10_union_of_two_sorted_arrays.py](arrays/10_union_of_two_sorted_arrays.py) |
 | 11 | Intersection of Two Sorted Arrays | [11_intersection_of_two_sorted_arrays.py](arrays/11_intersection_of_two_sorted_arrays.py) |
 | 12 | Missing Number | [12_missing_number.py](arrays/12_missing_number.py) |
+| 13 | Max Consecutive Ones | [13_max_consecutive_ones.py](arrays/13_max_consecutive_ones.py) |
