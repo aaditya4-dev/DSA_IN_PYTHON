@@ -29,13 +29,14 @@ DSA_IN_PYTHON/
 │   ├── 11_intersection_of_two_sorted_arrays.py
 │   ├── 12_missing_number.py
 │   ├── 13_max_consecutive_ones.py
-│   └── 14_single_number.py
+│   ├── 14_single_number.py
+│   └── 15_longest_subarray_with_sum_k.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`14` Completed)
+### Arrays (`15` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -53,3 +54,4 @@ DSA_IN_PYTHON/
 | 12 | Missing Number | [12_missing_number.py](arrays/12_missing_number.py) |
 | 13 | Max Consecutive Ones | [13_max_consecutive_ones.py](arrays/13_max_consecutive_ones.py) |
 | 14 | Single Number | [14_single_number.py](arrays/14_single_number.py) |
+| 15 | Longest Subarray with Sum K | [15_longest_subarray_with_sum_k.py](arrays/15_longest_subarray_with_sum_k.py) |
