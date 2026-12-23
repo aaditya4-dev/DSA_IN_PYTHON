@@ -31,13 +31,14 @@ DSA_IN_PYTHON/
 │   ├── 13_max_consecutive_ones.py
 │   ├── 14_single_number.py
 │   ├── 15_longest_subarray_with_sum_k.py
-│   └── 16_two_sum.py
+│   ├── 16_two_sum.py
+│   └── 17_sort_colors.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`16` Completed)
+### Arrays (`17` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -57,3 +58,4 @@ DSA_IN_PYTHON/
 | 14 | Single Number | [14_single_number.py](arrays/14_single_number.py) |
 | 15 | Longest Subarray with Sum K | [15_longest_subarray_with_sum_k.py](arrays/15_longest_subarray_with_sum_k.py) |
 | 16 | Two Sum | [16_two_sum.py](arrays/16_two_sum.py) |
+| 17 | Sort Colors | [17_sort_colors.py](arrays/17_sort_colors.py) |
