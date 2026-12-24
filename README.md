@@ -32,13 +32,14 @@ DSA_IN_PYTHON/
 │   ├── 14_single_number.py
 │   ├── 15_longest_subarray_with_sum_k.py
 │   ├── 16_two_sum.py
-│   └── 17_sort_colors.py
+│   ├── 17_sort_colors.py
+│   └── 18_majority_element.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`17` Completed)
+### Arrays (`18` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -59,3 +60,4 @@ DSA_IN_PYTHON/
 | 15 | Longest Subarray with Sum K | [15_longest_subarray_with_sum_k.py](arrays/15_longest_subarray_with_sum_k.py) |
 | 16 | Two Sum | [16_two_sum.py](arrays/16_two_sum.py) |
 | 17 | Sort Colors | [17_sort_colors.py](arrays/17_sort_colors.py) |
+| 18 | Majority Element | [18_majority_element.py](arrays/18_majority_element.py) |
