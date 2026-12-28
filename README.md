@@ -36,13 +36,14 @@ DSA_IN_PYTHON/
 │   ├── 18_majority_element.py
 │   ├── 19_maximum_subarray.py
 │   ├── 20_best_time_to_buy_and_sell_stock.py
-│   └── 21_rearrange_array_elements_by_sign.py
+│   ├── 21_rearrange_array_elements_by_sign.py
+│   └── 22_next_permutation.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`21` Completed)
+### Arrays (`22` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -67,3 +68,4 @@ DSA_IN_PYTHON/
 | 19 | Maximum Subarray | [19_maximum_subarray.py](arrays/19_maximum_subarray.py) |
 | 20 | Best Time to Buy and Sell Stock | [20_best_time_to_buy_and_sell_stock.py](arrays/20_best_time_to_buy_and_sell_stock.py) |
 | 21 | Rearrange Array Elements by Sign | [21_rearrange_array_elements_by_sign.py](arrays/21_rearrange_array_elements_by_sign.py) |
+| 22 | Next Permutation | [22_next_permutation.py](arrays/22_next_permutation.py) |
