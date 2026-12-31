@@ -38,13 +38,14 @@ DSA_IN_PYTHON/
 │   ├── 20_best_time_to_buy_and_sell_stock.py
 │   ├── 21_rearrange_array_elements_by_sign.py
 │   ├── 22_next_permutation.py
-│   └── 23_leaders_in_an_array.py
+│   ├── 23_leaders_in_an_array.py
+│   └── 24_longest_consecutive_sequence.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`23` Completed)
+### Arrays (`24` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -71,3 +72,4 @@ DSA_IN_PYTHON/
 | 21 | Rearrange Array Elements by Sign | [21_rearrange_array_elements_by_sign.py](arrays/21_rearrange_array_elements_by_sign.py) |
 | 22 | Next Permutation | [22_next_permutation.py](arrays/22_next_permutation.py) |
 | 23 | Leaders in an Array | [23_leaders_in_an_array.py](arrays/23_leaders_in_an_array.py) |
+| 24 | Longest Consecutive Sequence | [24_longest_consecutive_sequence.py](arrays/24_longest_consecutive_sequence.py) |
