@@ -39,13 +39,14 @@ DSA_IN_PYTHON/
 │   ├── 21_rearrange_array_elements_by_sign.py
 │   ├── 22_next_permutation.py
 │   ├── 23_leaders_in_an_array.py
-│   └── 24_longest_consecutive_sequence.py
+│   ├── 24_longest_consecutive_sequence.py
+│   └── 25_set_matrix_zeroes.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`24` Completed)
+### Arrays (`25` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -73,3 +74,4 @@ DSA_IN_PYTHON/
 | 22 | Next Permutation | [22_next_permutation.py](arrays/22_next_permutation.py) |
 | 23 | Leaders in an Array | [23_leaders_in_an_array.py](arrays/23_leaders_in_an_array.py) |
 | 24 | Longest Consecutive Sequence | [24_longest_consecutive_sequence.py](arrays/24_longest_consecutive_sequence.py) |
+| 25 | Set Matrix Zeroes | [25_set_matrix_zeroes.py](arrays/25_set_matrix_zeroes.py) |
