@@ -40,13 +40,14 @@ DSA_IN_PYTHON/
 │   ├── 22_next_permutation.py
 │   ├── 23_leaders_in_an_array.py
 │   ├── 24_longest_consecutive_sequence.py
-│   └── 25_set_matrix_zeroes.py
+│   ├── 25_set_matrix_zeroes.py
+│   └── 26_rotate_image.py
 └── README.md
 ```
 
 ## Progress Tracker
 
-### Arrays (`25` Completed)
+### Arrays (`26` Completed)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -75,3 +76,4 @@ DSA_IN_PYTHON/
 | 23 | Leaders in an Array | [23_leaders_in_an_array.py](arrays/23_leaders_in_an_array.py) |
 | 24 | Longest Consecutive Sequence | [24_longest_consecutive_sequence.py](arrays/24_longest_consecutive_sequence.py) |
 | 25 | Set Matrix Zeroes | [25_set_matrix_zeroes.py](arrays/25_set_matrix_zeroes.py) |
+| 26 | Rotate Image | [26_rotate_image.py](arrays/26_rotate_image.py) |
